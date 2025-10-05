@@ -1,0 +1,111 @@
+[
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Stay Time",
+    "page-name": "SampleApp.ConfigurationViewController",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  },
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Stay Time",
+    "page-name": "UINavigationController",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  },
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Load Time",
+    "page-name": "UINavigationController",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  },
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Load Time",
+    "page-name": "Main Page VC",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  },
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Stay Time",
+    "page-name": "Main Page VC",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  },
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Load Time",
+    "page-name": "Controllers VC",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  },
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Stay Time",
+    "page-name": "Controllers VC",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  },
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Stay Time",
+    "page-name": "SampleApp.UIHangViewController",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  },
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Stay Time",
+    "page-name": "SampleApp.MiniUIHangViewController",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  }
+
+]

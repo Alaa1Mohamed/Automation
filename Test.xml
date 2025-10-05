@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Test On iOS">
+<!--    <test name="Launch Test for Instance One">-->
+<!--        <parameter name="instance" value="instanceThree"/>-->
+<!--        <parameter name="Platform" value="iOS"/>-->
+<!--        <classes>-->
+<!--            <class name="testCases.AppLaunchEventsTests"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+    <test name="Analytics ON Test for Instance One">
+    <parameter name="Platform" value="iOS"/>
+    <parameter name="instance" value="instanceOne"/>
+    <parameter name="Setup" value="setupBuilder"/>
+        <classes>
+<!--                        <class name="testCases.NetworkEventsTestCases.NetworkEventsONTests">-->
+<!--                            <parameter name="Network" value="on"/>-->
+<!--                        </class>-->
+            <class name="testCases.NetworkEventsTestCases.NetworkEventsONTests"/>
+
+        </classes>
+    </test>
+
+</suite>

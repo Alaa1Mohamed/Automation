@@ -1,0 +1,25 @@
+[
+  {
+    "event-type": "Network",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "POST",
+    "page-name": "Session VC",
+    "subpage-name": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  },
+  {
+    "event-type": "Network",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "GET",
+    "page-name": "Session VC",
+    "subpage-name": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  }
+
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "event-type": "UIControl",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "UICollectionView",
+    "page-name": "Controllers VC",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi",
+    "event-description": "Clicked on Position row: 1, sec: 0"
+  },
+  {
+    "event-type": "UIControl",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "UISegmentedControl",
+    "page-name": "Controllers VC",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi",
+    "event-description": "Second"
+  },
+  {
+    "event-type": "UIControl",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "UISwitch",
+    "page-name": "Controllers VC",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi",
+    "event-description": "Disabled"
+  },
+  {
+    "event-type": "UIControl",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "UIStepper",
+    "page-name": "Controllers VC",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi",
+    "event-description": "1.0"
+  },
+  {
+    "event-type": "UIControl",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "UIStepper",
+    "page-name": "Controllers VC",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi",
+    "event-description": "0.0"
+  },
+  {
+    "event-type": "UIControl",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "UITableView",
+    "page-name": "Controllers VC",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi",
+    "event-description": "Clicked on Position row: 0, sec: 0"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Stay Time",
+    "page-name": "SampleApp.UIHangViewController",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi",
+    "hang-duration": "__not_null__"
+  },
+  {
+    "event-type": "Page",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "Stay Time",
+    "page-name": "SampleApp.MiniUIHangViewController",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi",
+    "hang-duration": "__not_null__"
+  }
+
+]

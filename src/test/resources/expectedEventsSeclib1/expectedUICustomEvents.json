@@ -1,0 +1,15 @@
+[
+  {
+    "event-type": "UIControl",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "UIButton",
+    "page-name": "SampleApp.UICustomViewController",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi",
+    "event-description": "UICustom Button"
+  }
+]

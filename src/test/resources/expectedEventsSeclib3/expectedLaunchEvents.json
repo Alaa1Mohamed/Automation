@@ -1,0 +1,23 @@
+[{
+  "event-type": "Application",
+  "device-orientation": "Portrait",
+  "x-vf-app-state": "Foreground",
+  "event-description": "App launched",
+  "event-element": "NA",
+  "page-name": "NA",
+  "subpage-name": "NA",
+  "x-vf-trace-tid": "NA",
+  "x-vf-user-id": "NA"
+},
+  {
+    "event-type": "Application",
+    "device-orientation": "Portrait",
+    "x-vf-app-state": "Foreground",
+    "event-element": "App Launch",
+    "page-name": "NA",
+    "subpage-name": "NA",
+    "x-vf-trace-tid": "NA",
+    "x-vf-user-id": "NA",
+    "x-vf-net-band": "NA",
+    "x-vf-net-type": "WiFi"
+  }]

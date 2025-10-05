@@ -1,0 +1,16 @@
+[
+    "device-orientation",
+    "x-vf-net-type",
+    "x-vf-trace-tid",
+    "x-vf-user-id",
+    "event-type",
+    "event-element",
+    "event-description",
+    "x-vf-net-band",
+    "page-name",
+    "x-vf-trace-session-id",
+    "x-vf-trace-timestamp",
+    "subpage-name",
+    "x-vf-trace-transaction-id",
+    "x-vf-app-state"
+]
